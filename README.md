@@ -316,7 +316,6 @@ This project is an academic project for PES University and is intended for educa
 
 For queries related to this project, please contact the team members through their respective GitHub profiles or raise an issue in the repository.
 
----
 
 **Project Repository:** [GitHub Link](https://github.com/pestechnology/PESU_RR_AIML_D_P23_Real_time_Weather_Analytics_and_Prediction_Tool_Team-4Cast)
 
